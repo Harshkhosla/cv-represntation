@@ -1,0 +1,225 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:sourabh@sourabhbajaj.com}{sourabh@sourabhbajaj.com}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : +1-123-456-7890 \\
+% \end{tabular*}
+
+\begin{center}
+    \textbf{\Huge \scshape Muskan Kewlani} \\ \vspace{1pt}
+    \small 9588836272 $|$ 
+    \href{mailto:muskankewlani123@gmail.com}{\underline{muskankewlani123@gmail.com}} $|$ 
+    \href{https://linkedin.com/in/muskan-kewlani-941798202}{\underline{linkedin.com/in/muskan-kewlani-941798202}}
+\end{center}
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Software Developer}{January 2025 -- Present}
+      {Perigon AI}{Bengaluru, Karnataka}
+      \resumeItemListStart
+        \resumeItem{Developed geospatial dashboards using Mapbox GL and MVT for large-scale spatial data visualization}
+        \resumeItem{Introduced layer toggling, overlays, and region-based filtering based on user interaction patterns, improving data exploration efficiency}
+        \resumeItem{Improved dashboard response time by ~60\% using smart caching, reducing PostgreSQL load}
+        \resumeItem{Achieved ~90\% test coverage using React Testing Library for key UI flows}
+      \resumeItemListEnd
+      
+% -----------Multiple Positions Heading-----------
+%    \resumeSubSubheading
+%     {Software Engineer I}{Oct 2014 - Sep 2016}
+%     \resumeItemListStart
+%        \resumeItem{Apache Beam}
+%          {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines}
+%     \resumeItemListEnd
+%    \resumeSubHeadingListEnd
+%-------------------------------------------
+
+    \resumeSubheading
+      {Software Developer}{March 2024 -- December 2024}
+      {Dekho Network Pvt Ltd}{Remote}
+      \resumeItemListStart
+        \resumeItem{Engineered a workflow automation platform supporting 10+ third-party integrations}
+        \resumeItem{Reduced automation setup time by ~30\% by building an admin interface for workflow configuration}
+        \resumeItem{Maintained ~99.9\% uptime by resolving 20+ production issues and coordinating fixes across critical workflows}
+        \resumeItem{Built REST APIs using Node.js, reducing API response time and optimizing data exchange between frontend and backend}
+    \resumeItemListEnd
+
+    \resumeSubheading
+      {Software Developer}{October 2023 -- February 2024}
+      {Devcorps}{Gurgaon}
+      \resumeItemListStart
+        \resumeItem{Contributed to a healthcare platform serving 1K+ users with insurance workflow management}
+        \resumeItem{Created 10+ reusable UI components and admin dashboard for managing users and insurance data}
+        \resumeItem{Improved application load time by ~35\% by eliminating redundant API calls}
+        \resumeItem{Migrated deployment from EC2 to AWS S3, reducing infrastructure cost by ~20\%} 
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{Better Uptime} $|$ \emph{Turborepo, MongoDB, React, Kafka, Docker}}{}
+          \resumeItemListStart
+            \resumeItem{Architected modular backend with worker and producer services for uptime monitoring}
+            \resumeItem{Processed real-time kafka streams for 5+ websites, ensuring consistent monitoring and anomaly detection}
+            \resumeItem{Built a frontend dashboard for real-time uptime monitoring and alert visualization}
+            \resumeItem{Integrated email and in-app alert systems, ensuring timely notification delivery for downtime events}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{Pay Us} $|$ \emph{Turborepo, MongoDB, Chakra UI, REST APIs, Git}}{}
+          \resumeItemListStart
+            \resumeItem{Created a Paytm-like application supporting secure transaction flows and wallet-based payment functionality}
+            \resumeItem{Engineered a custom payment gateway handling secure transactions and wallet-based payment flows}
+            \resumeItem{Designed modular authentication and user management systems with JWT, ensuring robust data security}
+            \resumeItem{Implemented a responsive UI/UX for smooth cross-platform performance and real-time updates}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+
+
+%
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Core}{: React.js, Next.js, JavaScript, TypeScript, Node.js, Express.js, MongoDB, PostgreSQL, REST APIs} \\
+     \textbf{Frontend}{: Redux, React Query, Tailwind CSS, Material UI, Chakra UI} \\
+     \textbf{Developer Tools}{: Git, Docker, AWS, VS Code, Turborepo } \\
+     \textbf{Cloud}{: AWS (S3, EC2)} \\
+    }}
+ \end{itemize}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+     {Bachelor of Technology in Electronics and Communication Engineering}{April 2020 -- May 2024}
+{Birla Institute of Technology, Mesra}{Ranchi}
+    \resumeItemListStart
+        \resumeItem{Minor in Computer Science}
+    \resumeItemListEnd
+  \resumeSubHeadingListEnd
+%-------------------------------------------
+%-----------ACHIEVEMENTS-----------
+\section{Achievements}
+\resumeSubHeadingListStart
+
+\resumeItem{Led a team of 5 to secure 2nd place at IIT Kanpur’s Pitch Primer competition, presenting a scalable startup solution}
+
+\resumeItem{Outperformed 100+ teams by effectively pitching technical architecture, business impact, and implementation strategy}
+
+\resumeSubHeadingListEnd
+\end{document}
